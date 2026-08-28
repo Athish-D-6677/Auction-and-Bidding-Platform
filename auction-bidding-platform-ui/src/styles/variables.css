@@ -1,0 +1,63 @@
+:root {
+  /* Brand Color Tokens - Deep Luxury Emerald & Metallic Gold */
+  --bg-dark-green: #0b1c13;
+  --bg-dark-green-surface: #11261b;
+  --bg-dark-green-card: #183324;
+  --bg-dark-green-glass: rgba(17, 38, 27, 0.85);
+
+  --bg-cream: #f4efe6;
+  --bg-cream-surface: #eae3d5;
+  --bg-cream-card: #ffffff;
+
+  /* Metallic Gold System */
+  --color-gold: #d4af37;
+  --color-gold-light: #f3e5ab;
+  --color-gold-hover: #e5be44;
+  --color-gold-dark: #aa8624;
+  --color-gold-muted: rgba(212, 175, 55, 0.12);
+  --color-gold-border: rgba(212, 175, 55, 0.3);
+
+  --gradient-gold: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa8624 100%);
+  --gradient-gold-hover: linear-gradient(135deg, #ffffff 0%, #e5be44 50%, #c49d29 100%);
+  --gradient-dark-emerald: linear-gradient(180deg, #0b1c13 0%, #11261b 100%);
+  --gradient-card-dark: linear-gradient(145deg, #163022 0%, #0d2116 100%);
+
+  /* Text Colors */
+  --color-cream-text: #f8f4ec;
+  --color-dark-text: #0d1e15;
+  --color-muted-text: #6b7c72;
+  --color-subtle-text: #9ab0a3;
+
+  /* Status Colors */
+  --color-red: #d93829;
+  --color-red-muted: rgba(217, 56, 41, 0.15);
+  --color-green-success: #2e7d32;
+  --color-green-muted: rgba(46, 125, 50, 0.15);
+  --color-blue-info: #1976d2;
+
+  /* Pastel Card Accent Gradients for Lot Thumbnails */
+  --pastel-sage-grad: linear-gradient(135deg, #d8e6d8 0%, #b5ceb5 100%);
+  --pastel-rose-grad: linear-gradient(135deg, #ebdada 0%, #d4b5b5 100%);
+  --pastel-blue-grad: linear-gradient(135deg, #dae7ed 0%, #b2d0de 100%);
+  --pastel-lavender-grad: linear-gradient(135deg, #e3dadf 0%, #c4b4bd 100%);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Elevation & Shadows */
+  --shadow-sm: 0 4px 12px rgba(11, 28, 19, 0.05);
+  --shadow-md: 0 10px 30px rgba(11, 28, 19, 0.08);
+  --shadow-lg: 0 20px 45px rgba(11, 28, 19, 0.15);
+  --shadow-gold-glow: 0 6px 25px rgba(212, 175, 55, 0.28);
+  --shadow-dark-card: 0 16px 36px rgba(0, 0, 0, 0.45);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  --transition-fast: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
